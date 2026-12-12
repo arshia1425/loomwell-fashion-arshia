@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join Loomwell</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .auth-page {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: #f7f5f0;
+    }
+    .auth-image {
+      background: url("https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200") center/cover;
+      min-height: 100vh;
+    }
+    .auth-form {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 55px 12%;
+      max-width: 650px;
+      width: 100%;
+      margin: auto;
+    }
+    .auth-form h1 { font-size: 42px; margin-bottom: 8px; }
+    .auth-form p { color: #777; margin-bottom: 28px; }
+    .auth-form input {
+      width: 100%; padding: 15px; margin-bottom: 15px;
+      border: 1px solid #ddd; background: transparent;
+      font: inherit; outline: none;
+    }
+    .auth-form button {
+      padding: 16px; background: #252525; color: white;
+      border: none; cursor: pointer; font: inherit;
+      letter-spacing: 1px;
+    }
+    .auth-form a { color: #252525; }
+    .auth-form .small { font-size: 13px; margin-top: 20px; }
+    @media(max-width: 700px) {
+      .auth-page { grid-template-columns: 1fr; }
+      .auth-image { display: none; }
+      .auth-form { padding: 45px 8%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-image"></div>
+
+    <div class="auth-form">
+      <a href="index.html" style="text-decoration:none;letter-spacing:3px;font-weight:bold;margin-bottom:45px;">LOOMWELL</a>
+
+      <h1>Create Account</h1>
+      <p>Join Loomwell and discover your style.</p>
+
+      <form id="signupForm">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="email" id="email" placeholder="Email Address" required>
+        <input type="tel" id="phone" placeholder="Phone Number" required>
+        <input type="password" id="password" placeholder="Create Password" minlength="8" required>
+        <input type="password" id="confirmPassword" placeholder="Confirm Password" minlength="8" required>
+        <button type="submit">CREATE ACCOUNT</button>
+      </form>
+
+      <p class="small">Already have an account? <a href="login.html">Log in</a></p>
+    </div>
+  </div>
+</body>
+</html>

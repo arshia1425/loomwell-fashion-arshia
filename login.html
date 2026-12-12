@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Loomwell</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f7f5f0;
+      color: #252525;
+    }
+    .auth-page {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .auth-image {
+      background: url("https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200") center/cover;
+    }
+    .auth-form {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 55px 12%;
+      max-width: 650px;
+      width: 100%;
+      margin: auto;
+    }
+    .brand {
+      text-decoration: none;
+      color: #252525;
+      font-weight: bold;
+      letter-spacing: 3px;
+      margin-bottom: 45px;
+    }
+    h1 { font-size: 42px; margin: 0 0 10px; }
+    .subtitle { color: #777; margin-bottom: 30px; }
+    input {
+      width: 100%;
+      padding: 16px;
+      margin-bottom: 17px;
+      border: 1px solid #ddd;
+      background: transparent;
+      font-size: 14px;
+      outline: none;
+    }
+    input:focus { border-color: #252525; }
+    button {
+      padding: 17px;
+      background: #252525;
+      color: white;
+      border: none;
+      cursor: pointer;
+      letter-spacing: 1px;
+      font-size: 13px;
+    }
+    .small {
+      margin-top: 25px;
+      color: #777;
+      font-size: 14px;
+    }
+    .small a { color: #252525; font-weight: bold; }
+    .back {
+      margin-top: 30px;
+      color: #777;
+      font-size: 13px;
+    }
+    @media(max-width:700px) {
+      .auth-page { grid-template-columns: 1fr; }
+      .auth-image { display: none; }
+      .auth-form { padding: 45px 8%; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="auth-page">
+    <div class="auth-image"></div>
+
+    <div class="auth-form">
+      <a href="index.html" class="brand">LOOMWELL</a>
+
+      <h1>Welcome Back.</h1>
+      <p class="subtitle">Sign in to continue your style journey.</p>
+
+      <form id="loginForm">
+        <input
+          type="email"
+          id="email"
+          placeholder="Email Address"
+          required
+        >
+
+        <input
+          type="password"
+          id="password"
+          placeholder="Password"
+          required
+        >
+
+        <button type="submit">SIGN IN</button>
+      </form>
+
+      <p class="small">
+        New to Loomwell?
+        <a href="signup.html">Create an account</a>
+      </p>
+
+      <a href="index.html" class="back">← Back to shopping</a>
+    </div>
+  </div>
+
+</body>
+</html>
